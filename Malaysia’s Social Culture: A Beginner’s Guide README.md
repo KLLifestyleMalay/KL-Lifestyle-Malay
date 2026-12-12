@@ -1,6 +1,6 @@
 Malaysia is a vibrant and diverse country known for its rich cultural heritage, warm hospitality, and dynamic social environment. For newcomers and travelers, understanding the social culture is key to building meaningful connections and enjoying a seamless experience. This guide provides a comprehensive overview of Malaysia’s social landscape, helping you navigate interactions, traditions, and modern lifestyle practices with confidence.
 
-For those looking to explore curated options and insights, resources like [Malaysia social lifestyle guide](https://klcallgirlmalay.net/) can offer additional perspectives on navigating social experiences in Kuala Lumpur and beyond.
+For those looking to explore curated options and insights, resources like [Malaysia social lifestyle guide](https://klcallgirlmalay.org/) can offer additional perspectives on navigating social experiences in Kuala Lumpur and beyond.
 
 ## Understanding Malaysia’s Multicultural Identity
 
