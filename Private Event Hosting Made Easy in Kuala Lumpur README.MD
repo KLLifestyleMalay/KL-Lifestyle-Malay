@@ -29,7 +29,7 @@ Event hosting companions are professionals who assist hosts in creating a smooth
 
 They can greet guests, facilitate introductions, maintain engaging conversations, and ensure that the atmosphere remains lively and welcoming. This allows hosts to focus on their guests and enjoy the event without being overwhelmed by responsibilities.
 
-For those exploring reliable options, [Kuala Lumpur private event hosting companions](https://klcallgirlmalay.net/) services are often associated with structured, professional support designed to simplify private event management.
+For those exploring reliable options, [Kuala Lumpur private event hosting companions](https://klcallgirlmalay.org/) services are often associated with structured, professional support designed to simplify private event management.
 
 ## Enhancing Guest Experience
 
