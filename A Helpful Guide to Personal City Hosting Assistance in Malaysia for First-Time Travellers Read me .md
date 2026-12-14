@@ -101,6 +101,6 @@ These steps will help you enjoy a well-rounded and fulfilling trip.
 
 Kuala Lumpur offers a unique blend of modern attractions and cultural depth, making it a must-visit destination in Southeast Asia. For first-time travellers, personal city hosting assistance can provide the support needed to explore the city with confidence and ease.
 
-Services such as [Kuala Lumpur personal event companions](https://klcallgirlmalay.net/) can help visitors navigate the city efficiently while enjoying personalized experiences tailored to their interests. By choosing reputable providers and approaching your journey with curiosity and respect, you can create a memorable and stress-free travel experience.
+Services such as [Kuala Lumpur personal event companions](https://klcallgirlmalay.org/) can help visitors navigate the city efficiently while enjoying personalized experiences tailored to their interests. By choosing reputable providers and approaching your journey with curiosity and respect, you can create a memorable and stress-free travel experience.
 
 Whether you’re visiting for leisure, business, or cultural exploration, the right guidance can transform your trip into something truly exceptional.
