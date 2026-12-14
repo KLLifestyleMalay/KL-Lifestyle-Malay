@@ -83,7 +83,7 @@ Elite event hosting often works alongside broader lifestyle support services in 
 
 By integrating these elements, clients can enjoy a comprehensive solution that covers every aspect of their event. From planning and logistics to execution and follow-up, everything is handled with precision.
 
-For those exploring tailored options, [KL elite event hosting professionals](https://klcallgirlmalay.net/) can provide insights into services that combine hosting expertise with lifestyle support to deliver exceptional event experiences.
+For those exploring tailored options, [KL elite event hosting professionals](https://klcallgirlmalay.org/) can provide insights into services that combine hosting expertise with lifestyle support to deliver exceptional event experiences.
 
 ---
 
