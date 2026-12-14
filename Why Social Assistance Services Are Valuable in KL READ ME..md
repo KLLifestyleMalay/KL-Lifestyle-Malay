@@ -43,7 +43,7 @@ Social assistance services enhance these experiences by:
 - Assisting with reservations and arrangements  
 - Facilitating smooth interactions during gatherings  
 
-For those seeking curated support, [Kuala Lumpur social evening assistance](https://klcallgirlmalay.net/) can provide insights into services that combine professional coordination with lifestyle enhancement.
+For those seeking curated support, [Kuala Lumpur social evening assistance](https://klcallgirlmalay.org/) can provide insights into services that combine professional coordination with lifestyle enhancement.
 
 ---
 
