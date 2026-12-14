@@ -133,7 +133,7 @@ Selecting the right service provider is crucial for achieving the desired result
 - **Flexibility:** Choose services that can adapt to different event types  
 - **Transparency:** Clear communication and pricing are essential  
 
-For those seeking reliable assistance, platforms offering [KL event and lifestyle companions](https://klcallgirlmalay.net/) services can provide access to experienced professionals who understand the nuances of Kuala Lumpur’s event scene.
+For those seeking reliable assistance, platforms offering [KL event and lifestyle companions](https://klcallgirlmalay.org/) services can provide access to experienced professionals who understand the nuances of Kuala Lumpur’s event scene.
 
 ---
 
