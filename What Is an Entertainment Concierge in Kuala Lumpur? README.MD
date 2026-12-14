@@ -143,7 +143,7 @@ Reliable concierges provide clear details about their services, pricing, and boo
 **Experience in the Local Market**  
 Providers with strong local networks are better positioned to secure reservations and recommend quality venues.
 
-If you're interested in exploring curated lifestyle and leisure services in the city, resources related to **[Kuala Lumpur entertainment concierge](https://klcallgirlmalay.net/)** options can provide helpful information about available support services and recommendations for visitors.
+If you're interested in exploring curated lifestyle and leisure services in the city, resources related to **[Kuala Lumpur entertainment concierge](https://klcallgirlmalay.org/)** options can provide helpful information about available support services and recommendations for visitors.
 
 ---
 
