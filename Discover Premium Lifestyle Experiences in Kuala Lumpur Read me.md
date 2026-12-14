@@ -51,7 +51,7 @@ Concierge services help manage daily tasks such as bookings, reservations, trave
 ### Social and Networking Experiences
 Kuala Lumpur also offers curated social environments where professionals and travelers can connect in elegant and comfortable settings.
 
-For those exploring curated lifestyle support services, platforms such as [Kuala Lumpur premium lifestyle experiences](https://klcallgirlmalay.net/) provide access to personalized assistance designed to enhance urban living convenience.
+For those exploring curated lifestyle support services, platforms such as [Kuala Lumpur premium lifestyle experiences](https://klcallgirlmalay.org/) provide access to personalized assistance designed to enhance urban living convenience.
 
 ---
 
