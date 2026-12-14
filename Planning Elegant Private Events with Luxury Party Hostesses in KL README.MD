@@ -2,7 +2,7 @@
 
 Kuala Lumpur is a city that effortlessly blends sophistication, culture, and modern luxury. From rooftop penthouses overlooking the skyline to exclusive private villas and five-star hotel suites, the Malaysian capital offers countless venues for unforgettable private events. Whether you are organizing a birthday celebration, anniversary gathering, corporate appreciation dinner, or an intimate VIP reception, attention to detail is essential.
 
-One of the key elements that can elevate a private function from ordinary to exceptional is professional hospitality support. Engaging a **[KL luxury party hostess for private events](https://klcallgirlmalay.net/)** can help ensure your event runs smoothly while maintaining an elegant and welcoming atmosphere.
+One of the key elements that can elevate a private function from ordinary to exceptional is professional hospitality support. Engaging a **[KL luxury party hostess for private events](https://klcallgirlmalay.org/)** can help ensure your event runs smoothly while maintaining an elegant and welcoming atmosphere.
 
 In this guide, we’ll explore how to plan a refined private event in Kuala Lumpur and how professional hostesses contribute to a seamless and memorable experience.
 
